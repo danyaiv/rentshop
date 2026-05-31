@@ -1,0 +1,13 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.sqlite
+.DS_Store
+
+# Docker
+docker-compose.override.yml
+
+appsettings.json
